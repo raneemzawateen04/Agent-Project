@@ -8,3 +8,6 @@ index.html
 # Python cache files
 __pycache__/
 *.py[cod]
+
+# Editor settings
+.vscode/
