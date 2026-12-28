@@ -11,3 +11,11 @@ __pycache__/
 
 # Editor settings
 .vscode/
+
+
+profile.txt
+job.txt
+articles.txt
+clean.py
+discovery_piscine/agent4/ex01/dashboard/
+discovery_piscine/agent4/ex02/dashboard/
